@@ -1,4 +1,4 @@
-/* ---------- Colours and base ---------- */
+
 :root{--pink:#E91E63;--gold:#C9A227;--dark:#1A1A2E;--bg:#fff8fa;--card:#fff;--text:#1A1A2E;--muted:#6b6b7b;--line:#f0dbe2;--shadow:0 8px 24px rgba(26,26,46,.08)}
 body.dark{--bg:#121221;--card:#1f1f36;--text:#f4f4f8;--muted:#b3b3c6;--line:#33334f}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -11,7 +11,7 @@ img{max-width:100%;display:block}
 main{max-width:1100px;margin:auto;padding:20px;min-height:75vh;animation:fade .3s ease}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
-/* ---------- Navigation ---------- */
+
 .navbar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:12px 20px;background:var(--dark)}
 .logo{font:700 1.35rem 'Playfair Display',serif;color:#fff}
 .logo i{color:var(--pink)}
@@ -21,7 +21,7 @@ nav a.current{color:var(--gold)}
 #menuBtn{display:none}
 .navbar .icon-btn{color:#fff}
 
-/* ---------- Buttons and forms ---------- */
+
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--pink);color:#fff;border:2px solid var(--pink);border-radius:30px;padding:9px 20px;font:500 .92rem Poppins,sans-serif;cursor:pointer;transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
 .btn.outline{background:transparent;color:var(--pink)}
@@ -35,7 +35,7 @@ label{display:block;font-size:.82rem;color:var(--muted)}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .between{justify-content:space-between}
 
-/* ---------- Layout blocks ---------- */
+
 .hero{text-align:center;color:#fff;padding:70px 20px;border-radius:24px;background:linear-gradient(135deg,#E91E63,#8e1c5a 60%,#1A1A2E)}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:10px}
 .search-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;max-width:760px;margin:24px auto}
@@ -70,7 +70,7 @@ td:first-child{color:var(--muted);width:42%}
 .step[hidden]{display:none}
 footer{background:var(--dark);color:#cfcfe0;text-align:center;padding:22px;font-size:.85rem;margin-top:40px}
 
-/* ---------- Toast and lightbox ---------- */
+
 #toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,150px);background:var(--dark);color:#fff;border:1px solid var(--gold);padding:12px 22px;border-radius:30px;transition:transform .3s;z-index:30;visibility:hidden;max-width:90%}
 #toast.show{transform:translate(-50%,0);visibility:visible}
 #lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;z-index:20}
@@ -78,7 +78,7 @@ footer{background:var(--dark);color:#cfcfe0;text-align:center;padding:22px;font-
 #lightbox img{max-height:90vh;max-width:92vw;border-radius:12px}
 #lightbox button{position:absolute;top:14px;right:20px;color:#fff;font-size:2rem}
 
-/* ---------- Phones and tablets ---------- */
+
 @media (max-width:900px){
   #menuBtn{display:block}
   nav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding-top:12px}
@@ -89,7 +89,7 @@ footer{background:var(--dark);color:#cfcfe0;text-align:center;padding:22px;font-
   main{padding:14px}
 }
 
-/* ---------- Spacious layout (keep this at the very end) ---------- */
+
 body{line-height:1.75}
 h1,h2,h3{line-height:1.35}
 h1{margin-bottom:12px}
@@ -141,8 +141,7 @@ footer{padding:34px 20px;margin-top:70px}
 }
 .search-bar{grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));max-width:980px}
 
-/* ---------- Themed dropdowns (keep at the very end) ---------- */
-/* Closed box: our own arrow, placed well inside the box. Works in all modern browsers. */
+
 select{
   appearance:none;
   padding-right:48px;
@@ -151,7 +150,6 @@ select{
   background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23E91E63' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 20px center;
 }
 
-/* Open list: supported by recent Chrome and Edge. Other browsers keep their normal list. */
 @supports (appearance:base-select){
   select, select::picker(select){appearance:base-select}
   select{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding-right:48px}

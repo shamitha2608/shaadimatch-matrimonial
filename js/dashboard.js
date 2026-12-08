@@ -1,4 +1,4 @@
-// Dashboard: statistics, notifications, recommendations and settings
+
 function dashboardPage() {
   if (needLogin()) return;
   const user = currentUser();
@@ -8,7 +8,7 @@ function dashboardPage() {
   const complete = Math.round(100 * keys.filter(k => user[k]).length / keys.length);
   const recommended = PROFILES.filter(p => p.gender !== user.gender)
     .sort((a, b) => (preferenceScore(user, b) ?? 0) - (preferenceScore(user, a) ?? 0)).slice(0, 3);
-  // Views of your own profile are simulated because there are no other real users
+
   const stats = [["Your profile views (demo)", 2 + mine("sent", []).length], ["Profiles you viewed", views], ["Interests received", mine("received", []).length], ["Interests sent", mine("sent", []).length],
     ["Mutual matches", mine("matches", []).length], ["Messages", messages], ["Shortlisted", mine("shortlist", []).length]];
 

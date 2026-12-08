@@ -1,4 +1,4 @@
-// Router: reads the address after # and draws the matching page
+
 const ROUTES = {
   home: homePage, profiles: searchPage, profile: profilePage, register: () => registerPage(false),
   login: loginPage, edit: () => { if (!needLogin()) registerPage(true); }, matches: matchesPage, messages: messagesPage, dashboard: dashboardPage,
@@ -17,7 +17,7 @@ function router() {
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
-// One click listener for shortlist buttons, photo zoom and closing the zoom
+
 document.addEventListener("click", e => {
   const mark = e.target.closest("[data-shortlist]");
   if (mark) {
